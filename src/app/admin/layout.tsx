@@ -238,7 +238,7 @@ export default function AdminLayout({
         {/* Page content */}
         <main
           className="flex-1 overflow-y-auto p-6"
-          style={{ backgroundColor: "#F9F6F0" }}
+          style={{ backgroundColor: "#E8F0E1" }}
         >
           {children}
         </main>

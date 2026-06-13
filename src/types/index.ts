@@ -1,4 +1,4 @@
-export type BookingStatus = 'pending' | 'confirmed' | 'cancelled'
+export type BookingStatus = 'pending' | 'confirmed' | 'invoiced' | 'cancelled'
 
 export type Menu = {
   id: string
@@ -19,6 +19,7 @@ export type BookingMenu = {
 
 export type Booking = {
   id: string
+  booking_id: string  
   customer_name: string
   contact_number: string
   booking_date: string
